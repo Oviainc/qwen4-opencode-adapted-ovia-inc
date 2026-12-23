@@ -46,6 +46,16 @@ spend on the tasks both versions solve.
   llama.cpp merged GGUF (about 32 GB+ RAM), or offline validation.
 - `test_kit.py` — adapter integrity, config and scorer tests.
 
+## Adapter weights
+
+The adapter weights (`adapter_model.safetensors`, 27,537,056 bytes)
+ship as an asset on the
+[v1.0.0 release](https://github.com/Oviainc/qwen4-opencode-adapted-ovia-inc/releases/tag/v1.0.0):
+GitHub web uploads cap at 25 MB, so the weights are not committed in
+the tree. Download `adapter_model.safetensors` from the release and
+place it at `adapter/adapter_model.safetensors` alongside
+`adapter/adapter_config.json`.
+
 ## Running it
 
 On a machine with a 24 GB or larger NVIDIA GPU:
